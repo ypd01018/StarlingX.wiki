@@ -6,7 +6,7 @@ StalingX관련 글은 제가 졸업작품을 할 당시의 버전인 StarlingX 2
 
 **StarlingX란?**
 
-[##_Image|kage@mIxeZ/btqCKhxEU6h/dU96y9ukpkNHcxKtllLzl1/img.png|alignLeft|data-origin-width="0" data-origin-height="0" width="234" height="272" data-ke-mobilestyle="widthContent"|||_##]
+![image](https://blog.kakaocdn.net/dn/mIxeZ/btqCKhxEU6h/dU96y9ukpkNHcxKtllLzl1/img.png)
 
 StarlingX는 Edge Computing을 위해 OpenStack Foundation에서 공개한 오픈 소스 프로젝트입니다.
 
@@ -14,15 +14,15 @@ StarlingX는 Edge Computing을 위해 OpenStack Foundation에서 공개한 오�
 
 운영에 필요한 통합 플랫폼을 제공하기 위해 만들어진 프로젝트이며 고가용성(HA), QoS, 보안, 저지연성 등의 목적을 가지고 있습니다.
 
-[##_Image|kage@sKqM0/btqCJm6Z216/jr0QaXVAdgtyPOVosgi1H1/img.png|alignCenter|data-origin-width="0" data-origin-height="0" data-ke-mobilestyle="widthContent"|||_##]
+![image](https://blog.kakaocdn.net/dn/sKqM0/btqCJm6Z216/jr0QaXVAdgtyPOVosgi1H1/img.png)
 
 OpenStack, Kubernetes, CEPH 등의 다양한 프로젝트를 보유하고 있으며 가상머신과 컨테이너 기반 워크로드, 베어메탈 환경을 혼합하고 관리합니다.
 
-[##_Image|kage@cISrJV/btqCLc3FTpb/sSTgPESR0zrckj6qU7PrMK/img.png|alignCenter|data-origin-width="789" data-origin-height="417" width="838" height="661" data-filename="blob" data-ke-mobilestyle="widthContent"|||_##]
+![image](https://blog.kakaocdn.net/dn/cISrJV/btqCLc3FTpb/sSTgPESR0zrckj6qU7PrMK/img.png)
 
 StarlingX 1.0에서는 거의 물리서버에서 OpenStack을 기반으로 한 플랫폼이였으나 StarlingX 2.0으로 넘어오면서 Container를 기반으로 한 Kubernetes 중심의 플랫폼이 되었습니다. 이를 통해 VM과 Container를 통합한 워크로드 환경에서 사용 가능해졌으며 1.0의 기반이였던 OpenStack도 Kubernetes에 올리면서 기능별로 Containerized 되었습니다. 이를 이용해 2.0에서는 불가능 하지만 후에는 라즈베리파이등 IoT 장비에 Kubernetes를 통해 Edge Node로 설정하는 것을 준비하고 있습니다.
 
-[##_Image|kage@MHHYC/btqCKARf968/h0kegiNFU7KLSjYVxsaNv0/img.png|alignCenter|data-origin-width="1187" data-origin-height="622" data-filename="blob" data-ke-mobilestyle="widthContent"|||_##]
+![image](https://blog.kakaocdn.net/dn/MHHYC/btqCKARf968/h0kegiNFU7KLSjYVxsaNv0/img.png)
 
   StarlingX의 주요 기능으로는 아래와 같습니다.
 
@@ -46,19 +46,7 @@ Host에서 발생한 오류나 문제를 탐지하고, 자동으로 이를 처�
 
 보안 업데이트나 새로운 기능을 위한 소프트웨어 업데이트를 자동으로 배포하는 기능으로 종단간 롤링 업그레이드 솔루션을 통해서 간단히 노드 간의 롤링 업그레이드를 수행할 수 있는 기능도 제공합니다.
 
-[https://www.starlingx.io/](https://www.starlingx.io/)
-
-[
-
-Home | StarlingX
-
-About StarlingX StarlingX is a complete cloud infrastructure software stack for the edge used by the most demanding applications in industrial IOT, telecom, video delivery and other ultra-low latency use cases. With deterministic low latency required by ed
-
-www.starlingx.io
-
-
-
-](https://www.starlingx.io/)
+[StarlingX 공식 문서](https://www.starlingx.io/)
 
 더 자세한 내용은 위의 StalingX의 공식 홈페이지에서 알 수 있습니다.
 
