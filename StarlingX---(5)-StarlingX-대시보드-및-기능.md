@@ -43,7 +43,7 @@ Host inventory 탭입니다. 로그인을 하면 위와 같은 화면을 볼 수
 
 좌측의 Data Networks 탭을 선택하면 자신이 선택한 2개의 랜 포트가 어떻게 활용되고 있는지 볼 수 있습니다.
 
-[##_Image|kage@IFm8D/btqCOfMs2AL/DUogFPf6r1OwCEKIOxTth0/img.png|alignCenter|data-origin-width="1918" data-origin-height="893" data-filename="blob" data-ke-mobilestyle="widthContent"|||_##]
+![image](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FIFm8D%2FbtqCOfMs2AL%2FDUogFPf6r1OwCEKIOxTth0%2Fimg.png)
 
 Falut Manager탭입니다.
 
