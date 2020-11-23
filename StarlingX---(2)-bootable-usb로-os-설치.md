@@ -4,17 +4,7 @@ StarlingX 1.0 버전에서는 어렵게 필요한걸 다 다운받아서 이미�
 
 Window환경에서 Bootable usb를 만들기 위해서는 이미지 파일을 받아야합니다.
 
-[http://mirror.starlingx.cengn.ca/mirror/starlingx/release/2.0.1/centos/outputs/iso/](http://mirror.starlingx.cengn.ca/mirror/starlingx/release/2.0.1/centos/outputs/iso/)
-
-[
-
-Index of /mirror/starlingx/release/2.0.1/centos/outputs/iso/
-
-mirror.starlingx.cengn.ca
-
-
-
-](http://mirror.starlingx.cengn.ca/mirror/starlingx/release/2.0.1/centos/outputs/iso/)
+(StarlingX 2.0 image)[http://mirror.starlingx.cengn.ca/mirror/starlingx/release/2.0.1/centos/outputs/iso/]
 
 위의 주소에 들어가셔서 bootimage.iso를 받으시면 됩니다. 외국 서버여서 속도는 매우 느립니다.
 
