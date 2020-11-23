@@ -16,7 +16,7 @@ StarlingX에서 제공하는 설치 방법은 가상환경 위에서 설치하�
 
 먼저 설치를 하기 위한 하드웨어 요구사항입니다.
 
-[image](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FQDWrl%2FbtqCKzE1uDY%2FX6K1OFy8q8LZyKuMwbB6qk%2Fimg.png)
+![image](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FQDWrl%2FbtqCKzE1uDY%2FX6K1OFy8q8LZyKuMwbB6qk%2Fimg.png)
 
 StarlingX는 꽤나 높은 사양을 필요로합니다. 저도 연구실의 지원이 없었으면 불가능했을겁니다.
 
