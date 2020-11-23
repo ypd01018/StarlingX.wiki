@@ -1,6 +1,6 @@
 ## StarlingX 과정
 
-[StarlingX란](https://github.com/ypd01018/StarlingX/wiki/StarlingX) <br/>
+[StarlingX란](https://github.com/ypd01018/StarlingX/wiki/StarlingX%EB%9E%80) <br/>
 [StarlingX - (1)구성 및 최소 요구사항](https://github.com/ypd01018/StarlingX/wiki/StarlingX---(1)%EA%B5%AC%EC%84%B1-%EB%B0%8F-%EC%B5%9C%EC%86%8C-%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD) <br/>
 [StarlingX - (2) bootable usb로 os 설치](https://github.com/ypd01018/StarlingX/wiki/StarlingX---(2)-bootable-usb%EB%A1%9C-os-%EC%84%A4%EC%B9%98) <br/>
 [StarlingX - (3) Ansible을 이용한 kubernetes 설치](https://github.com/ypd01018/StarlingX/wiki/StarlingX---(3)-Ansible%EC%9D%84-%EC%9D%B4%EC%9A%A9%ED%95%9C-kubernetes-%EC%84%A4%EC%B9%98) <br/>
